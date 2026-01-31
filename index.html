@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini App Productos</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+
+  <!-- CONTENEDOR VERTICAL -->
+  <div class="flex flex-col gap-8 w-full max-w-2xl">
+
+    <!-- TARJETA 1 → FORMULARIO  -->
+    <section class="bg-white shadow-2xl rounded-2xl p-8">
+
+      <h2 class="text-xl font-bold mb-6 text-center">
+        Agregar Producto
+      </h2>
+
+      <form id="productForm" class="flex flex-col gap-4">
+
+        <input
+          id="name"
+          type="text"
+          placeholder="Nombre del producto"
+          class="border p-3 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
+        />
+
+        <input
+          id="price"
+          type="number"
+          placeholder="Precio"
+          class="border p-3 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
+        />
+
+        <button
+          class="bg-blue-500 text-white p-3 rounded-lg hover:bg-blue-600 transition">
+          Guardar
+        </button>
+
+      </form>
+
+      <!-- MENSAJES -->
+      <p id="message" class="text-sm mt-4 text-center"></p>
+
+      <!-- BOTÓN SINCRONIZAR -->
+      <button
+        id="syncBtn"
+        class="mt-6 w-full bg-green-500 text-white p-3 rounded-lg hover:bg-green-600 transition">
+         Sincronizar con API
+      </button>
+
+    </section>
+
+
+    <!-- TARJETA 2 → LISTA -->
+    <section class="bg-white shadow-2xl rounded-2xl p-8">
+
+      <h2 class="text-xl font-bold mb-6 text-center">
+         Lista de Productos
+      </h2>
+
+      <ul
+        id="productList"
+        class="space-y-3 max-h-[400px] overflow-y-auto">
+      </ul>
+
+    </section>
+
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
